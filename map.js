@@ -124,19 +124,19 @@
                 <td class="rank-1">Pierson 1st</td>
               </tr>
               <tr>
-                <td class="rank-2">Max 2nd</td>
-                <td class="rank-2">Max 2nd</td>
+                <td class="rank-2">Glenn 2nd</td>
+                <td class="rank-2">Glenn 2nd</td>
                 <td class="rank-2">Glenn 2nd</td>
                 <td class="rank-2">Max 2nd</td>
               </tr>
               <tr>
-                <td class="rank-3">Glenn 3rd</td>
-                <td class="rank-3">Glenn 3rd</td>
+                <td class="rank-3">Leif(pure evil) 3rd</td>
+                <td class="rank-3">Max 3rd</td>
                 <td class="rank-3">Max 3rd</td>
                 <td class="rank-3">Glenn 3rd</td>
               </tr>
               <tr>
-                <td class="rank-4">Leif 4th</td>
+                <td class="rank-4">Max 4th</td>
                 <td class="rank-4">Leif 4th</td>
                 <td class="rank-4">Leif 4th</td>
                 <td class="rank-4">Leif 4th</td>
